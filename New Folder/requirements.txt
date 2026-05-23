@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+plotly
+yfinance
+pandas-ta
+streamlit-autorefresh
+requests
